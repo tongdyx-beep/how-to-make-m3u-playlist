@@ -1,0 +1,169 @@
+# How to #EXTVLCOPT:http-user-agent=WeWatch/1.7.4 (Linux;Android 11) ExoPlayerLib/2.13.2
+#EXTINF:-32 player-buffer="50" tvg-id="PNN.kh" tvg-name="PNN (1080p)" tvg-logo="https://i.imgur.com/8wLatph.png" group-title="ប៉ុស្តិ៍ខ្មែរ",PNN (1080p)
+https://wwkhhome.wewatch.asia/nl.m3u8?id=PNN1003
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="CNC" tvg-logo="https://cnc.com.kh/img/logo.jpg" group-title="CTN Group",CNC 
+#http://103.25.92.30:10017/2.m3u8
+#http://live.happywatch99.com/livehd12/ade9370aadadedbee81fa5e0f228bd37.sdp/playlist.m3u8
+#http://43.245.34.8:9000/OneTV/CNC.m3u8
+http://43.252.18.195:5080/live/streams/cnctv.m3u8
+#EXTINF:-1 tvg-id="(no tvg-id)" tvg-name="CTN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/CTN_2003.png/revision/latest?cb=20191209085803" group-title="CTN Group",CTN 
+#work-http://103.25.92.30:10016/2.m3u8
+#work-https://live.happywatch99.com/live/ctn_hp99$!24/playlist.m3u8
+https://cdnssc.wewatch.asia/b3A9WTJsa1BUVTRNa0pDTWtRNE1UYzVORFEzT1VOQ05VRkZRak13UlRnMk1VTXdPVFV6Sm5OMFBXeHBkbVVtYzNSNVBXaHNjdyUzZCUzZCZ0b2s9Njk3YmU0ODE1ZWNiNjc2ZjBhNjk2ZTNjNzZhMWRiM2U2YTA5YzYyOCZkZXZpZD1kY2ZhZWZhNzNhNjM4ZGZhMmNjZGM2M2VmNzUyZTVjNw%3D%3D/master.m3u8
+#http://live.happywatch99.com/livehd10/02587745dbd71d978954203d7ec78497.sdp/playlist.m3u8
+#http://43.245.34.8:9000/OneTV/CTN.m3u8
+#http://43.252.18.195:5080/live/streams/ctntv.m3u8
+#EXTM3U
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/9wJe71I.png" group-title="Khmer",Apsara TV11
+https://live.ams.com.kh/app/stream/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/EcqEMMg.png" group-title="Khmer",Rasmey Hang Meas HDTV
+http://clive.malisresidences.com:1935/rhm_hdtv/_definst_/smil:RHMHDTV.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/P8oOR8I.png" group-title="Khmer",Hang Meas HDTV
+http://clive.malisresidences.com:1935/hm_hdtv/_definst_/smil:hmhdt12356.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer",Hang Meas Cine
+http://clive.malisresidences.com:1935/hmcine/_definst_/smil:hmcine.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer",Hang Meas Go UHD
+http://clive.malisresidences.com:1935/hmgo/_definst_/smil:hmgo.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer",Hang Meas Now
+http://clive.malisresidences.com:1935/hmnow/_definst_/smil:hmnow.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="" group-title="Khmer",Hang Meas Play UHD
+http://clive.malisresidences.com:1935/hmplay/_definst_/smil:hmplay.smil/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/J8YLi0C.png" group-title="Khmer",CNC Replay
+https://live.happywatch99.com/livehd12/ade9370aadadedbee81fa5e0f228bd37.sdp/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="Khmer",CTN Replay
+https://live.happywatch99.com/livehd10/02587745dbd71d978954203d7ec78497.sdp/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/yrdr4Po.png" group-title="Khmer",CTV8 HD
+https://live.happywatch99.com/livehd17/60b8e758d3dac2865fa0cd868d0f7ec4.sdp/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/bV6sawt.png" group-title="Khmer",Fresh News
+http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/SNTf2r3.png" group-title="Khmer",Komsan
+http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://khmertv.com/wp-content/uploads/2020/12/newlogo.png" group-title="Khmer",Khmer TV
+https://livefta.malimarcdn.com/ftaedge00/khmertv2020.stream/chunklist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/fbI2ybo.png" group-title="Khmer",MOI TV
+http://202.62.56.22:8080/hls/MOITV.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/lhxRefQ.png" group-title="Khmer",MY TV
+https://live.happywatch99.com/livehd11/90ecf35382a7597e553200692c3fc384.sdp/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/oZPorvg.png" group-title="Khmer",Sea TV
+https://seatv.netlinkbroadcaster.com/hls/test.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/iMZLyoX.png" group-title="Khmer",TV5
+https://live.happywatch99.com/livehd14/77bbe9df6a93cf229cd40f1400af00fa.sdp/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="Khmer",TVK
+https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/L36ptO2.png" group-title="Khmer",TVK2
+https://live.kh.malimarcdn.com/live/tvk2.stream/playlist.m3u8
+
+#EXTINF:0 tvg-country="KH" tvg-logo="https://i.imgur.com/rnV0Ui1.png" group-title="Khmer",WIKI TV
+https://stream.wikitv.asia/live/ngrp:myStream_all/playlist.m3u8 M3U playlist
+
+M3u files to queue files for playback in Multimedia players
+
+# Index
+
+1. About .M3U
+2. Uses of .M3U
+3. How to make .M3U playlist
+4. Sample playlist
+
+# About .M3U
+
+M3U or **M**oving **P**icture Experts Group Audio Layer **3**
+
+M3U is a de facto standard with extension .m3u.
+
+M3U file is a plain text file that specifies the path of one or more media files.
+
+Each entry carries one media path. The media path can be referred by the following ways:
+
+- localpath
+	- e.g., C:\My Music\Heavysets.mp3 (External Folder)
+	- e.g. Heavysets.mp3 (Internal Folder)
+- URL
+	- e.g., http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+
+
+# Uses of .M3U
+
+M3U file format is used to creating a single-entry playlist file pointing to a stream on the Internet or local files.
+
+It is used to make playlist tracks.
+
+It implementation is very easy.
+
+# How to make .M3U playlist
+
+The M3U files is use # character for include extension.
+
+It uses two extension for create playlist. They are listed out in the following,
+
+1. #EXTM3U
+2. #EXTINF
+
+## #EXTM3U
+
+It is file header. It is a default one for creating M3U playlist.
+
+The playlist is start from this line. Without this we cannot start playlist.
+
+### Example:
+
+```
+#EXTM3U
+```
+
+## #EXTINF
+
+This is used to Add file path to the playlist.
+
+This is also used tracking all information about the playlist like filename, duration and title.
+
+### Example:
+
+```m3u
+#EXTINF:191,Artist Name - Track Title
+```
+
+# Sample playlist
+
+### Sample 1
+
+```
+#EXTM3U
+
+#EXTINF:123, BigBuckBunny - BigBuckBunny
+http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+
+#EXTINF:321,ElephantsDream - ElephantsDream
+http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+```
+
+### Sample 2
+
+```
+#EXTM3U
+
+#EXTINF:123, BigBuckBunny - BigBuckBunny
+http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg
+
+#EXTINF:321,ElephantsDream - ElephantsDream
+http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg
+```
